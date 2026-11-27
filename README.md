@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SalesIntel AI
 Beginner-friendly local tutorial project. Python 3.11 recommended.
 
@@ -45,3 +46,6 @@ Run the server in a terminal and inspect the detailed error printed there. Do no
 
 ## People search fix
 Treg's live validation response confirms the identity field is `company_domain`. Replace any old TREG_PEOPLE_BODY override in your .env with `TREG_PEOPLE_BODY='{"company_domain":"{company_domain}"}'` and use POST. Restart the server. Live people search success still needs testing.
+=======
+# -Build-an-AI-Sales-Research-Multi-Agent-System-with-LangGraph-Treg-FastAPI
+>>>>>>> 09bf3469c97335f7620a7048390d0854720f8e30
