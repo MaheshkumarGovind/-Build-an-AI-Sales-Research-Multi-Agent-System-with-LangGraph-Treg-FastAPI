@@ -1,0 +1,9 @@
+@"
+sales/
+venv/
+agent/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+"@ | Out-File -Encoding utf8 .gitignore
